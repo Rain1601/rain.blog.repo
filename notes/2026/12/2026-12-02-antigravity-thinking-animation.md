@@ -1,7 +1,7 @@
 ---
 date: 2026-12-02
-title: 给 Antigravity 试着做了一个思考动效
-titleEn: Made a thinking animation for Antigravity
+title: 为 Antigravity 设计了一套思考动效
+titleEn: Designing a thinking animation for Antigravity
 tags: [AI, Coding agent, UX, Antigravity]
 video: /notes/2026-12-02-antigravity-flat-trinity.mp4
 poster: /notes/2026-12-02-antigravity-flat-trinity.jpg
@@ -11,11 +11,11 @@ linkTitleEn: Post on Google AI Developers Forum
 ---
 ![Flat 01 纯平三标形变](/notes/2026-12-02-antigravity-flat-trinity.gif)
 
-最近用 Claude 跑长任务时，发现自己居然会盯着它那个橙色小圆点看一会儿，不太会马上切走。切回 Antigravity，页面上只有一个灰色的 `Working`，等个十几秒就忍不住分心。
+用 Claude 跑长任务时，它左侧的思考动效让我能更长时间把注意力留在当前页面；切回 Antigravity，对话区只有一个灰色的 `Working`，等待过程很容易出戏。
 
-干脆自己动手给 Antigravity 试着做了一个思考动效。改了几版，最后留下来的是上面这个 22 秒循环的纯平版本：Google 的 G、Gemini 的四角星、四点变形、Antigravity 的 A 顺着接起来，缩到 24px 图标大小也不会糊（下面有高清视频和 24px 放大对比）。
+围绕“长时间专注”这个点，我给 Antigravity 设计了一套 22 秒循环的思考动效：将 Google 的 `G`、Gemini 的星标、四点形变与 Antigravity 的 `A` 衔接在一起，在 24px 图标尺寸下依然清晰可辨。
 
-顺手也发去了官方开发者社区，看看大家觉得怎么样～
+下方是高清演示视频和 24px 局部放大效果，也同步发到了 Google AI Developers Forum。
 
 ![24px 放大对比](/notes/2026-12-02-antigravity-flat-trinity-qa.png)
 
@@ -23,10 +23,10 @@ linkTitleEn: Post on Google AI Developers Forum
 
 ![Flat 01 Brand Morph](/notes/2026-12-02-antigravity-flat-trinity.gif)
 
-While running long tasks in Claude lately, I noticed I actually keep watching its little orange dot animation instead of immediately switching tabs. Back in Antigravity, it's just plain gray "Working" text, so after ten or fifteen seconds my eyes wander off.
+During long runs in Claude, the thinking animation keeps my attention on the page. In Antigravity, the plain gray `Working` label makes it easy to lose focus while waiting.
 
-I spent an afternoon trying to make a thinking animation for Antigravity instead. After a few iterations, I settled on this 22-second flat loop: the Google G, the Gemini star, four morphing dots, and the Antigravity A flowing into each other. Even shrunk down to a 24px icon, the shapes still hold up.
+With sustained focus in mind, I designed a 22-second looping thinking animation for Antigravity that connects the Google `G`, the Gemini star, a four-dot morph, and the Antigravity `A`, while staying legible at 24px icon size.
 
-Posted it to the Google AI Developers Forum too to see what people think.
+The full-resolution video and a 24px zoom check are below, and the proposal is also up on the Google AI Developers Forum.
 
 ![24px Zoom Check](/notes/2026-12-02-antigravity-flat-trinity-qa.png)
