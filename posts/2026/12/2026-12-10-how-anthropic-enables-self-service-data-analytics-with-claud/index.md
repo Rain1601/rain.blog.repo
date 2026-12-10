@@ -1,6 +1,6 @@
 ---
-title: "How Anthropic enables self-service data analytics with Claude (简体中文)"
-date: "2026-12-09"
+title: "Anthropic 如何借助 Claude 实现自助式数据分析"
+date: "2026-12-10"
 updated: "2026-12-10"
 lang: "zh"
 summary: "简体中文 译文 - 从URL导入: https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude"
